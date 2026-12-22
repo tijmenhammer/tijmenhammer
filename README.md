@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dark.svg">
-  <img width="100%" src="light.svg" alt="Tijmen Hammer, founder and software engineer in the Netherlands. A portrait drawn with Rust code from Liberty, next to a short profile.">
+  <img width="100%" src="light.svg" alt="Tijmen Hammer, founder and software engineer in Amsterdam. A portrait drawn with Rust code from Liberty, next to a short profile.">
 </picture>
 
 <p align="center">
